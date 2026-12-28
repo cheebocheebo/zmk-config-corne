@@ -126,7 +126,7 @@
 
         sys_switch {
             bindings = <&tog 9>;
-            key-positions = <37 38 39 40 41 42>;
+            key-positions = <37 39 40 42>;
         };
 };
 
